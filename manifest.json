@@ -1,0 +1,14 @@
+{
+  "name": "Mimi Code",
+  "short_name": "Mimi Code",
+  "description": "A real offline coding AI that runs entirely on your phone.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#161418",
+  "theme_color": "#161418",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
